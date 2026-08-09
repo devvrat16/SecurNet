@@ -1,0 +1,11 @@
+# Core ML and data stack
+numpy
+pandas
+scikit-learn
+joblib
+tensorflow
+matplotlib
+
+# SDN controller stack
+ryu
+eventlet

@@ -1,0 +1,40 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+antigravity_env/
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Local agent/tooling folders
+.agent/
+.gemini/
+.tmp_ryu/
+
+# Logs and temporary outputs
+*.log
+output.txt
+started.txt
+
+# Large datasets and generated arrays/artifacts
+datasets/**/*.npy
+datasets/**/*.pkl
+datasets/InSDN_DatasetCSV/
+datasets/Kaggle_DDoS/
+datasets/mock_insdn.csv
+datasets/sdn_attack_log.csv
+
+# Model artifacts
+models/*.h5
+models/*.pkl
+models/*.joblib
+
+# Documents/binaries that are usually large
+*.pdf
